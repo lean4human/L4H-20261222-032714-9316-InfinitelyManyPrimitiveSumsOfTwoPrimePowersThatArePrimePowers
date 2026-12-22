@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b",
-      "source": {
-        "revision": "bb0129197f50fa1ba939cfe71f89219b2d29896b",
-        "path": "README.md",
-        "sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
-        "authors": [
-          "Euro Vidal Sampaio"
-        ],
-        "locator": "MathOverflow question 508114, first revision, sole paragraph, first sentence",
-        "prior_credit": "Euro Vidal Sampaio asked the question on MathOverflow on 14 February 2026."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many triples of prime powers $x,y,z$ such that $x+y=z$ and $\\gcd(x,y)=1$?",
@@ -35,7 +23,43 @@
           "title": "两个互素的素数幂之和也是素数幂，这样的解有无穷多组吗？",
           "value": "和本身也可以是素数的高次幂。题目既包含由小素数间隙给出的解，也包含和为高次幂的解。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Primes count as powers with exponent one. The number one is excluded. The sum is allowed to be a proper power.",
+        "correspondence": {
+          "conclusion": "The set of such triples is infinite.",
+          "correspondence": "IsPrimePow requires a positive exponent, and Nat.Coprime means gcd one. Common divisors of the two summands also divide their sum. Each triple records the values, independently of how a power is written.",
+          "definitions": "A prime power is $p^k$ with $p$ prime and $k$ a positive integer. Exponent one is allowed. A primitive solution has coprime summands. For $x+y=z$ this means that all three entries are pairwise coprime.",
+          "hypotheses": "All ordered triples of positive prime powers with coprime summands and the specified sum.",
+          "reviewer": "site-review-QUZMdotPHVFViyj1zWyhHg0sckyC3HpKIDbEn4IIHDY",
+          "scope": "Primes count as powers with exponent one. The number one is excluded. The sum is allowed to be a proper power.",
+          "source_statement": "Are there infinitely many triples of prime powers $x,y,z$ such that $x+y=z$ and $\\gcd(x,y)=1$?"
+        },
+        "dependencies": "Natural prime powers, addition, coprimality and infinitude of a set.",
+        "domains": "All ordered triples of positive prime powers with coprime summands and the specified sum.",
+        "evidence": {
+          "audit_sha256": "8683301ba04ac54f0d4ee2978b09364073914959b61f4a508f848d7581c7aa28",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2e1c84a039be35f6e2e6c25471ebf697ab028d7b75a3dbfd1eee0982f1041554"
+        },
+        "nonvacuity": "Two, three and five form an admissible triple.",
+        "preparer": "site-publication-bb0129197f50fa1ba939cfe71f89219b2d29896b",
+        "reviewer": "site-review-QUZMdotPHVFViyj1zWyhHg0sckyC3HpKIDbEn4IIHDY",
+        "source_sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
+        "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b"
+      },
+      "source": {
+        "authors": [
+          "Euro Vidal Sampaio"
+        ],
+        "locator": "MathOverflow question 508114, first revision, sole paragraph, first sentence",
+        "path": "README.md",
+        "prior_credit": "Euro Vidal Sampaio asked the question on MathOverflow on 14 February 2026.",
+        "revision": "bb0129197f50fa1ba939cfe71f89219b2d29896b",
+        "sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4"
+      },
+      "state": "ready",
+      "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b"
     }
   }
 }

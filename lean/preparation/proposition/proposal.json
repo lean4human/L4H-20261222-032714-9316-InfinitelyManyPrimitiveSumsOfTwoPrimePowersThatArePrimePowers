@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "infinitely many",
+      "id": "infinite",
+      "lean_fragment": "}.Infinite",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "primitive solutions",
+      "id": "primitive",
+      "lean_fragment": "Nat.Coprime v.1 v.2.1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$x,y,z$ are all prime powers",
+      "id": "powers",
+      "lean_fragment": "IsPrimePow v.1 ∧ IsPrimePow v.2.1 ∧ IsPrimePow v.2.2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$x+y=z$",
+      "id": "addition",
+      "lean_fragment": "v.1 + v.2.1 = v.2.2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-bb0129197f50fa1ba939cfe71f89219b2d29896b",
+  "reading": {
+    "en": {
+      "contribution": "The sum may itself be a higher power of a prime. The question includes those triples as well as triples arising from small gaps between primes.",
+      "credit": "Euro Vidal Sampaio asked the question on MathOverflow on 14 February 2026.",
+      "motivation": "Adding two and three gives the prime five. Doubling all three numbers destroys coprimality. Are there infinitely many distinct primitive triples?",
+      "statement": "Are there infinitely many triples of prime powers $x,y,z$ such that $x+y=z$ and $\\gcd(x,y)=1$?",
+      "title": "Are infinitely many sums of two coprime prime powers themselves prime powers?"
+    },
+    "zh": {
+      "contribution": "和本身也可以是素数的高次幂。题目既包含由小素数间隙给出的解，也包含和为高次幂的解。",
+      "credit": "Euro Vidal Sampaio 于 2026 年 2 月 14 日在 MathOverflow 提出此问。",
+      "motivation": "二和三相加得到素数五，给出一组本原解。把三个数都翻倍就失去了互素性。这样的本原解是否有无穷多组？",
+      "statement": "是否有无穷多组素数幂 $x,y,z$ 满足 $x+y=z$ 且 $\\gcd(x,y)=1$？",
+      "title": "两个互素的素数幂之和也是素数幂，这样的解有无穷多组吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-032714-9316-InfinitelyManyPrimitiveSumsOfTwoPrimePowersThatArePrimePowers",
+  "review_scope": {
+    "boundary_cases": "Primes count as powers with exponent one. The number one is excluded. The sum is allowed to be a proper power.",
+    "correspondence": {
+      "conclusion": "The set of such triples is infinite.",
+      "correspondence": "IsPrimePow requires a positive exponent, and Nat.Coprime means gcd one. Common divisors of the two summands also divide their sum. Each triple records the values, independently of how a power is written.",
+      "definitions": "A prime power is $p^k$ with $p$ prime and $k$ a positive integer. Exponent one is allowed. A primitive solution has coprime summands. For $x+y=z$ this means that all three entries are pairwise coprime.",
+      "hypotheses": "All ordered triples of positive prime powers with coprime summands and the specified sum.",
+      "reviewer": "site-review-QUZMdotPHVFViyj1zWyhHg0sckyC3HpKIDbEn4IIHDY",
+      "scope": "Primes count as powers with exponent one. The number one is excluded. The sum is allowed to be a proper power.",
+      "source_statement": "Are there infinitely many triples of prime powers $x,y,z$ such that $x+y=z$ and $\\gcd(x,y)=1$?"
+    },
+    "dependencies": "Natural prime powers, addition, coprimality and infinitude of a set.",
+    "domains": "All ordered triples of positive prime powers with coprime summands and the specified sum.",
+    "nonvacuity": "Two, three and five form an admissible triple.",
+    "preparer": "site-publication-bb0129197f50fa1ba939cfe71f89219b2d29896b",
+    "reviewer": "site-review-QUZMdotPHVFViyj1zWyhHg0sckyC3HpKIDbEn4IIHDY",
+    "source_sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
+    "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Euro Vidal Sampaio"
+    ],
+    "locator": "MathOverflow question 508114, first revision, sole paragraph, first sentence",
+    "path": "README.md",
+    "prior_credit": "Euro Vidal Sampaio asked the question on MathOverflow on 14 February 2026.",
+    "revision": "bb0129197f50fa1ba939cfe71f89219b2d29896b",
+    "sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4"
+  },
+  "source_digest": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
+  "sources": {
+    "README.md": {
+      "sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.IsPrimePow\nimport Mathlib.Data.Set.Finite.Basic\n\ndef wishpool_target_prop : Prop :=\n  {v : ℕ × ℕ × ℕ |\n    IsPrimePow v.1 ∧ IsPrimePow v.2.1 ∧ IsPrimePow v.2.2 ∧\n    v.1 + v.2.1 = v.2.2 ∧ Nat.Coprime v.1 v.2.1}.Infinite\n",
+    "state": "preparing",
+    "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b"
+  },
+  "target_id": "proposition"
+}
