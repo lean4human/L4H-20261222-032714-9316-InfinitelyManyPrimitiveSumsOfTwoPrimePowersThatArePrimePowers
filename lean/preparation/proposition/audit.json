@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Interchanging the summands contributes at most two ordered triples for each unordered solution.",
+      "clause": "infinite",
+      "conclusion": "The conclusion is infinitude of primitive solutions without a prime gap assumption.",
+      "definitions": "Set infinitude counts distinct ordered triples of natural numbers satisfying the displayed predicate.",
+      "dependencies": "Mathlib set infinitude preserves the intended meaning of arbitrarily many distinct solutions.",
+      "hypotheses": "Each member has three prime powers satisfying the same equation and coprimality requirement.",
+      "nonvacuity": "The two summands two and three and their sum five give an explicit legal triple, but do not settle infinitude.",
+      "quantifiers": "The proposition asks for infinitely many triples in the single set of solutions, with no value fixed beforehand.",
+      "scope_and_credit": "Euro Vidal Sampaio asks the main question and then names a separate sufficient prime-gap condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two equal prime-power summands have a nontrivial common divisor and are excluded.",
+      "clause": "primitive",
+      "conclusion": "The set includes only primitive triples. Multiplying a fixed solution by a common factor cannot create another legal solution.",
+      "definitions": "Natural coprimality of the summands means their greatest common divisor is one.",
+      "dependencies": "The natural coprimality predicate is interchangeable with the exact greatest common divisor test.",
+      "hypotheses": "Under the sum equation, coprimality of the summands implies coprimality of each with the sum.",
+      "nonvacuity": "The two initial summands two and three have greatest common divisor one and their sum gives a primitive triple.",
+      "quantifiers": "Each triple counted in the infinite set is required to satisfy the coprimality condition.",
+      "scope_and_credit": "The word primitive in the fixed first paragraph is preserved as a restriction on every triple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Unit and zero are excluded, while exponent one is allowed in any coordinate.",
+      "clause": "powers",
+      "conclusion": "The three entries may have different bases and independently chosen positive exponents.",
+      "definitions": "IsPrimePow means a positive power of a prime. Exponent one allows an ordinary prime.",
+      "dependencies": "Mathlib's prime-power predicate matches the same convention in the cited formal statement.",
+      "hypotheses": "The allowed values are positive and greater than one, and are further subject to the equation and coprimality.",
+      "nonvacuity": "The example two plus three gives five, with exponent one in all coordinates.",
+      "quantifiers": "Each of the three entries separately has the prime-power property. There is no common choice of base or exponent.",
+      "scope_and_credit": "The original says all three are prime powers. Specializing the sum to be prime would narrow the question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Permuting the two summands preserves the equation. Exchanging a summand with the sum generally does not.",
+      "clause": "addition",
+      "conclusion": "The third entry is fixed by the first two, giving a direct correspondence with ordered pairs whose sum is a prime power.",
+      "definitions": "The first two entries are the summands and the third is their ordinary natural-number sum.",
+      "dependencies": "Ordinary natural addition suffices and introduces no modular or approximate equality.",
+      "hypotheses": "All entries are prime powers and the summands are coprime, so zero and trivial scaling are excluded.",
+      "nonvacuity": "As a separate legal shape, one hundred sixty-nine and three hundred forty-three sum to five hundred twelve.",
+      "quantifiers": "The equality is required of the same three entries for every member of the proposed infinite set.",
+      "scope_and_credit": "The first sentence fixes the equation, and the following remark gives a sufficient condition without changing the target.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2e1c84a039be35f6e2e6c25471ebf697ab028d7b75a3dbfd1eee0982f1041554",
+  "repository": "lean4human/L4H-20261222-032714-9316-InfinitelyManyPrimitiveSumsOfTwoPrimePowersThatArePrimePowers",
+  "reviewer_operation": "site-review-QUZMdotPHVFViyj1zWyhHg0sckyC3HpKIDbEn4IIHDY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The single main question asks for infinitely many primitive solutions of the exact sum equation. The Lean proposition uses set infinitude, three independent prime-power predicates, ordinary addition and coprime summands on the same triple.",
+  "source_digest": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
+  "target_id": "proposition"
+}
