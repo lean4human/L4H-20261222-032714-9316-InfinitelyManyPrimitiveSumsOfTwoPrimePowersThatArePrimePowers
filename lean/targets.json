@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-032714-9316-InfinitelyManyPrimitiveSumsOfTwoPrimePowersThatArePrimePowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "562aed982c393be2d925dccbbf521a81db1575aecfed19ad919cb62e1171768b",
+      "source": {
+        "revision": "bb0129197f50fa1ba939cfe71f89219b2d29896b",
+        "path": "README.md",
+        "sha256": "80fb4f714668464733d60fb718990a082b3e348037267349f05b3fdb68995ce4",
+        "authors": [
+          "Euro Vidal Sampaio"
+        ],
+        "locator": "MathOverflow question 508114, first revision, sole paragraph, first sentence",
+        "prior_credit": "Euro Vidal Sampaio asked the question on MathOverflow on 14 February 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many triples of prime powers $x,y,z$ such that $x+y=z$ and $\\gcd(x,y)=1$?",
+          "title": "Are infinitely many sums of two coprime prime powers themselves prime powers?",
+          "value": "The sum may itself be a higher power of a prime. The question includes those triples as well as triples arising from small gaps between primes."
+        },
+        "zh": {
+          "statement": "是否有无穷多组素数幂 $x,y,z$ 满足 $x+y=z$ 且 $\\gcd(x,y)=1$？",
+          "title": "两个互素的素数幂之和也是素数幂，这样的解有无穷多组吗？",
+          "value": "和本身也可以是素数的高次幂。题目既包含由小素数间隙给出的解，也包含和为高次幂的解。"
+        }
+      }
+    }
+  }
 }
